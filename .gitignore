@@ -1,0 +1,8 @@
+out
+.vscode
+.idea
+src 2
+*.zip
+*.iml
+
+.DS_Store
